@@ -1,0 +1,14 @@
+# Runtime output
+logs/
+data/
+
+# Compiled output. Tracking bin/ means a checkout can carry class files built by
+# a different JDK than the one used to run them, which fails at runtime rather
+# than at build time. Build from src/ instead - see sources.txt.
+bin/
+
+# Generated test-coverage report (JaCoCo)
+coverage/
+
+# Local editor and tool settings - machine-specific, not part of the project.
+.claude/

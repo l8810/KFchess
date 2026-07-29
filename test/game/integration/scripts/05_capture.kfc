@@ -1,0 +1,12 @@
+Board
+wR bN .
+. . .
+. . bK
+
+click 50 50
+click 150 50
+wait 1000
+print board
+. wR .
+. . .
+. . bK

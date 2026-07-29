@@ -1,0 +1,20 @@
+# Line endings are decided here rather than by each contributor's core.autocrlf,
+# so a checkout looks the same on Windows, macOS and Linux.
+
+# Normalise every text file to LF in the repository; Git still checks it out with
+# the platform's native endings.
+* text=auto
+
+# Batch files are read by cmd.exe, which is happiest with CRLF - keep them that
+# way in the working copy on every platform.
+*.bat text eol=crlf
+
+# Shell scripts must stay LF even when checked out on Windows, or the shebang
+# line carries a stray CR and the interpreter is not found.
+*.sh text eol=lf
+
+# Declared explicitly so Git never tries to "fix" line endings inside them.
+*.png binary
+*.jar binary
+*.db binary
+*.exec binary
